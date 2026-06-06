@@ -1,0 +1,31 @@
+{
+  "name": "login-system-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajaynegii/Login-System-MERN.git"
+  },
+  "author": "Ajay Negi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ajaynegii/Login-System-MERN/issues"
+  },
+  "homepage": "https://github.com/ajaynegii/Login-System-MERN#readme",
+  "description": "A simple login system backend built with Node.js, Express, and MongoDB. Features basic database connection, user schema with authentication, and server listening on port 8000. This project demonstrates user authentication using JWT (JSON Web Tokens).",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.3",
+    "nodemailer": "^8.0.10",
+    "nodemon": "^3.1.14",
+    "yup": "^1.7.1"
+  }
+}
